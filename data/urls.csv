@@ -1,4 +1,4 @@
-url,label
+﻿url,label
 https://google.com,0
 http://login-secure-update-bank.com/signin,1
 https://github.com,0
@@ -9,3 +9,9 @@ https://python.org,0
 http://update-netflix-billing-info-now.co,1
 https://wikipedia.org,0
 http://secure-paypal-login-verification.com,1
+https://github.com/login,0
+https://accounts.google.com/signin,0
+https://docs.python.org/3/,0
+http://192.168.1.10/bank-login-verify,1
+http://kyc-pan-card-update-india.top/confirm,1
+https://www.nptel.ac.in,0
